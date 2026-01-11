@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Talent Hunt 2026 | Official Portal</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Swiper Slider CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css"/>
+
+<!-- jsPDF -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#0a0a0a;color:#fff;overflow-x:hidden;}
+header{height:100vh;background:linear-gradient(rgba(0,0,0,.7), rgba(0,0,0,.9)),url('pic 5.png') center/cover no-repeat;display:flex;align-items:center;justify-content:center;text-align:center;animation:zoomBg 20s infinite alternate;}
+@keyframes zoomBg{from{background-size:100%;}to{background-size:110%;}}
+header h1{font-size:4rem;font-weight:700;animation:slideDown 1.5s ease;}
+header p{margin-top:15px;font-size:1.2rem;opacity:0.9;animation:fadeIn 2.5s ease;}
+.btn{margin-top:30px;padding:15px 40px;background:crimson;color:#fff;border-radius:30px;text-decoration:none;font-weight:600;display:inline-block;transition:0.3s;cursor:pointer;border:none;}
+.btn:hover{background:#fff;color:#000;}
+section{padding:80px 10%;}
+h2{text-align:center;margin-bottom:50px;font-size:2.5rem;color:crimson;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:30px;}
+.card{background:#111;padding:30px;border-radius:15px;transition:.4s;text-align:center;}
+.card:hover{transform:translateY(-10px) scale(1.02);background:#1b1b1b;}
+form{max-width:600px;margin:auto;display:flex;flex-direction:column;gap:15px;}
+input,select,textarea{padding:15px;border-radius:10px;border:none;outline:none;}
+footer{background:#000;text-align:center;padding:30px;font-size:.9rem;opacity:.8;}
+@keyframes slideDown{from{transform:translateY(-50px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+/* Countdown Timer */
+#countdown{display:flex;justify-content:center;gap:30px;font-size:2rem;margin-bottom:50px;}
+#countdown div{background:#111;padding:20px;border-radius:10px;min-width:80px;text-align:center;transition:0.3s;}
+/* Ticket & Receipt */
+.ticket{background:#111;padding:20px;border-radius:15px;margin-top:20px;text-align:center;}
+/* Admin Dashboard */
+#adminPanel{display:none;margin-top:50px;}
+#adminPanel table{width:100%;border-collapse:collapse;}
+#adminPanel th, #adminPanel td{border:1px solid #fff;padding:10px;text-align:center;}
+#adminPanel th{background:crimson;}
+/* Swiper */
+.swiper{width:100%;padding:20px 0;}
+.swiper-slide img{width:100%;border-radius:15px;}
+</style>
+</head>
+<body>
+
+<header>
+<div>
+<h1><b>CYON GOT TALENT 26'</b></h1>
+<p>Season Two</p>
+<a href="#register" class="btn">Register Now</a>
+</div>
+</header>
+
+<section>
+<h2>Countdown to CYON GOT TALENT 26'</h2>
+<div id="countdown">
+<div><span id="days">00</span><br>Days</div>
+<div><span id="hours">00</span><br>Hours</div>
+<div><span id="minutes">00</span><br>Minutes</div>
+<div><span id="seconds">00</span><br>Seconds</div>
+</div>
+</section>
+
+<section>
+<h2>About The Event</h2>
+<p style="text-align:center;">
+CYON GOT TALENT 26' is a premium talent discovery platform designed to uncover
+raw creativity across music, dance, comedy, spoken word, and creative arts, and lots more.
+</p>
+</section>
+
+<section>
+<h2>Event Activities</h2>
+<div class="grid">
+<div class="card">🎤 Live Performances</div>
+<div class="card">🎶 Music Battles</div>
+<div class="card">💃 Dance Showdowns</div>
+<div class="card">😂 Comedy Acts</div>
+<div class="card">🏆 Judges Scoring</div>
+<div class="card">🎁 Grand Prizes</div>
+</div>
+</section>
+
+<section>
+<h2>Talent Categories</h2>
+<div class="grid">
+<div class="card">Singing</div>
+<div class="card">Dancing</div>
+<div class="card">Comedy</div>
+<div class="card">Spoken Word</div>
+<div class="card">Instrumentals</div>
+<div class="card">Creative Arts</div>
+</div>
+</section>
+
+<section>
+<h2>Gallery - CYON GOT TALENT Season One</h2>
+<div class="swiper mySwiper">
+<div class="swiper-wrapper">
+<div class="swiper-slide"><img src="Pic 1.jpg" alt=""></div>
+<div class="swiper-slide"><img src="pic 2.jpg" alt=""></div>
+<div class="swiper-slide"><img src="pic 3.jpg" alt=""></div>
+<div class="swiper-slide"><img src="pic 4.jpg" alt=""></div>
+<div class="swiper-slide"><img src="pic 5.png" alt=""></div>
+<div class="swiper-slide"><img src="pic 6.jpg" alt=""></div>
+</div>
+<div class="swiper-button-next"></div>
+<div class="swiper-button-prev"></div>
+<div class="swiper-pagination"></div>
+</div>
+</section>
+
+<section id="register">
+<h2>Paid Registration</h2>
+
+<form id="registrationForm" action="https://formspree.io/f/xaqqwavb" method="POST">
+<input type="text" name="fullname" id="fullname" placeholder="Full Name" required>
+<input type="email" name="email" id="email" placeholder="Email Address" required>
+<input type="tel" name="phone" id="phone" placeholder="Phone Number" required>
+<select name="category" id="category" required>
+<option value="">Select Talent Category</option>
+<option>Singing</option>
+<option>Dancing</option>
+<option>Comedy</option>
+<option>Spoken Word</option>
+<option>Instrumental</option>
+</select>
+<input type="hidden" name="payment_reference" id="paymentRef">
+<button type="button" class="btn" onclick="payWithPaystack()">Pay & Complete Registration</button>
+</form>
+
+<div class="ticket" id="ticket" style="display:none;">
+<h3>🎫 CYON GOT TALENT 26' Ticket</h3>
+<p>Name: <span id="ticketName"></span></p>
+<p>Category: <span id="ticketCategory"></span></p>
+<p>Payment Ref: <span id="ticketRef"></span></p>
+<button class="btn" onclick="downloadTicket()">Download Ticket</button>
+</div>
+
+</section>
+
+
+
+<footer>
+© 2026 CYONGOTTALENT. All Rights Reserved.
+</footer>
+
+<!-- JS Libraries -->
+<script src="https://js.paystack.co/v1/inline.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+
+<script>
+
+// ================= COUNTDOWN TIMER =================
+const eventDate = new Date("2026-06-30T18:00:00").getTime();
+setInterval(() => {
+  const now = new Date().getTime();
+  const distance = eventDate - now;
+
+  if (distance < 0) {
+    document.getElementById("countdown").innerHTML = "Event Started!";
+    return;
+  }
+
+  document.getElementById("days").innerText =
+    Math.floor(distance / (1000 * 60 * 60 * 24));
+  document.getElementById("hours").innerText =
+    Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  document.getElementById("minutes").innerText =
+    Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  document.getElementById("seconds").innerText =
+    Math.floor((distance % (1000 * 60)) / 1000);
+}, 1000);
+
+// ================= SWIPER =================
+new Swiper(".mySwiper", {
+  loop: true,
+  autoplay: { delay: 2500 },
+  navigation: {
+    nextEl: ".swiper-button-next",
+    prevEl: ".swiper-button-prev"
+  },
+  pagination: {
+    el: ".swiper-pagination",
+    clickable: true
+  }
+});
+
+// ================= PAYSTACK =================
+function payWithPaystack() {
+  const form = document.getElementById("registrationForm");
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
+
+  const name = document.getElementById("fullname").value;
+  const email = document.getElementById("email").value;
+  const phone = document.getElementById("phone").value;
+  const category = document.getElementById("category").value;
+
+  const handler = PaystackPop.setup({
+    key: "pk_test_549c5a72b28cbabbe0a250f4982bc5b7ea9296ec",
+    email: email,
+    amount: 200000,
+    currency: "NGN",
+    ref: "TH26-" + Date.now(),
+
+    callback: function (response) {
+      // attach payment reference
+      document.getElementById("paymentRef").value = response.reference;
+
+      // submit to Formspree silently
+      const formData = new FormData(form);
+      submitToFormspree(formData);
+
+      // show ticket
+      showTicket(name, category, response.reference);
+
+      alert("Payment successful! Please download your ticket.");
+    },
+
+    onClose: function () {
+      alert("Payment not completed. Registration cancelled.");
+    }
+  });
+
+  handler.openIframe();
+}
+
+// ================= FORMSpree (AJAX) =================
+function submitToFormspree(formData) {
+  fetch("https://formspree.io/f/xxxxxx", {
+    method: "POST",
+    headers: {
+      "Accept": "application/json"
+    },
+    body: formData
+  })
+  .then(() => {
+    console.log("Formspree submission successful");
+  })
+  .catch(err => {
+    console.error("Formspree error:", err);
+  });
+}
+
+// ================= SHOW TICKET =================
+function showTicket(name, category, ref) {
+  document.getElementById("ticketName").innerText = name;
+  document.getElementById("ticketCategory").innerText = category;
+  document.getElementById("ticketRef").innerText = ref;
+  document.getElementById("ticket").style.display = "block";
+}
+
+// ================= DOWNLOAD TICKET PDF =================
+function downloadTicket() {
+  const { jsPDF } = window.jspdf;
+  const doc = new jsPDF();
+
+  const name = document.getElementById("ticketName").innerText;
+  const category = document.getElementById("ticketCategory").innerText;
+  const ref = document.getElementById("ticketRef").innerText;
+
+  // Header
+  doc.setFillColor(200, 0, 0);
+  doc.rect(0, 0, 210, 40, "F");
+
+  doc.setTextColor(255, 255, 255);
+  doc.setFontSize(18);
+  doc.text("CYON GOT TALENT 26'", 105, 25, { align: "center" });
+
+  // Body
+  doc.setTextColor(0, 0, 0);
+  doc.setFontSize(14);
+  doc.text(`Name: ${name}`, 20, 60);
+  doc.text(`Category: ${category}`, 20, 75);
+  doc.text(`Payment Reference: ${ref}`, 20, 90);
+
+  doc.setFontSize(12);
+  doc.text("This ticket confirms your registration.", 20, 115);
+  doc.text("Present this ticket (printed or digital) on event day.", 20, 130);
+
+  const safeName = name.replace(/[^a-z0-9]/gi, "_").toLowerCase();
+  doc.save(`${safeName}_CYON_GOT_TALENT_26_TICKET.pdf`);
+}
+
+</script>
+
+
+</body>
+</html>
